@@ -1,0 +1,31 @@
+{
+    "categories": [
+        {
+            "id": "cspm",
+            "name": "CSPM Executive dashboard",
+            "widgets": [
+                {
+                    "id": "w1",
+                    "title": "Widget A",
+                    "text": "Random text A"
+                },
+                {
+                    "id": "w2",
+                    "title": "Widget B",
+                    "text": "Random text B"
+                }
+            ]
+        },
+        {
+            "id": "ops",
+            "name": "Operations",
+            "widgets": [
+                {
+                    "id": "w3",
+                    "title": "Widget X",
+                    "text": "Random text X"
+                }
+            ]
+        }
+    ]
+}
